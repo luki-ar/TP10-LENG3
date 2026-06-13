@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Aventurero</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light d-flex align-items-center min-vh-100 py-5">
+
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="card shadow">
+                    <div class="card-body p-4">
+                        <h2 class="text-center mb-4">El Registro del Aventurero</h2>
+                        
+                        <div id="formulario-rpg">
+                            <div id="paso1" class="mb-3">
+                                <label class="fw-bold">1. ¿Cuál es el nombre de tu personaje?</label>
+                                <input type="text" id="q1" class="form-control mt-1">
+                                <div id="msj1" class="msj-error"></div>
+                            </div>
+
+                            <div id="paso2" class="mb-3 d-none">
+                                <label class="fw-bold">2. ¿Cuál es tu raza?</label>
+                                <select id="q2" class="form-select mt-1">
+                                    <option value="">Selecciona una...</option>
+                                    <option value="Humano">Humano</option>
+                                    <option value="Elfo">Elfo</option>
+                                    <option value="Enano">Enano</option>
+                                    <option value="Orco">Orco</option>
+                                </select>
+                                <div id="msj2" class="msj-error"></div>
+                            </div>
+
+                            <div id="paso3" class="mb-3 d-none">
+                                <label class="fw-bold">3. ¿Cuál es tu clase?</label>
+                                <select id="q3" class="form-select mt-1">
+                                    <option value="">Selecciona una...</option>
+                                    <option value="Guerrero">Guerrero</option>
+                                    <option value="Mago">Mago</option>
+                                    <option value="Arquero">Arquero</option>
+                                    <option value="Sanador">Sanador</option>
+                                </select>
+                                <div id="msj3" class="msj-error"></div>
+                            </div>
+
+                            <div id="paso4" class="mb-3 d-none">
+                                <label class="fw-bold">4. ¿Cuál es el nombre de tu reino de origen?</label>
+                                <input type="text" id="q4" class="form-control mt-1">
+                                <div id="msj4" class="msj-error"></div>
+                            </div>
+
+                            <div id="paso5" class="mb-3 d-none">
+                                <label class="fw-bold">5. ¿Cuál es el nombre de tu arma principal?</label>
+                                <input type="text" id="q5" class="form-control mt-1">
+                                <div id="msj5" class="msj-error"></div>
+                            </div>
+
+                            <div id="paso6" class="mb-3 d-none">
+                                <label class="fw-bold">6. ¿Cuál es tu número de registro de aventurero?</label>
+                                <input type="text" id="q6" class="form-control mt-1">
+                                <div id="msj6" class="msj-error"></div>
+                            </div>
+
+                            <div id="paso7" class="mb-3 d-none">
+                                <label class="fw-bold">7. ¿Cuántos puntos de vida tenés?</label>
+                                <input type="text" id="q7" class="form-control mt-1">
+                                <div id="msj7" class="msj-error"></div>
+                            </div>
+
+                            <div id="paso8" class="mb-3 d-none">
+                                <label class="fw-bold">8. ¿Cuántas batallas ganaste?</label>
+                                <input type="text" id="q8" class="form-control mt-1">
+                                <div id="msj8" class="msj-error"></div>
+                            </div>
+
+                            <div id="paso9" class="mb-3 d-none">
+                                <label class="fw-bold">9. ¿Cuándo nació tu personaje?</label>
+                                <input type="date" id="q9" class="form-control mt-1">
+                                <div id="msj9" class="msj-error"></div>
+                            </div>
+
+                            <div id="paso10" class="mb-3 d-none">
+                                <label class="fw-bold">10. ¿Cuándo comenzaste tu aventura?</label>
+                                <input type="date" id="q10" class="form-control mt-1">
+                                <div id="msj10" class="msj-error"></div>
+                            </div>
+                        </div>
+
+                        <div id="botones" class="d-flex justify-content-between mt-4">
+                            <button id="btnRetroceder" class="btn btn-secondary w-100 me-2" onclick="retroceder()" disabled>Retroceder</button>
+                            <button id="btnSiguiente" class="btn btn-primary w-100 me-2" onclick="siguiente()">Siguiente</button>
+                            <button id="btnReiniciar" class="btn btn-danger w-100" onclick="reiniciar()">Reiniciar</button>
+                        </div>
+
+                        <div id="mensajeFinal" class="mt-4 text-center fw-bold text-success fs-5 d-none p-3 border border-success rounded bg-success-subtle"></div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
